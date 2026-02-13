@@ -1,0 +1,12 @@
+{
+  "name": "backend",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "python manage.py runserver",
+    "start": "gunicorn vizitAfricaBackend.wsgi:application",
+    "migrate": "python manage.py migrate",
+    "lint": "flake8 .",
+    "test": "python manage.py test"
+  }
+}

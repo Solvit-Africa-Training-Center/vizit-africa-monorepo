@@ -1,0 +1,1054 @@
+{
+  "Common": {
+    "brandName": "Vizit Africa",
+    "startPlanning": "Start Journey",
+    "bookFlight": "Plan a Flight",
+    "learnMore": "View Options",
+    "viewAll": "View All",
+    "bookNow": "Request Quote",
+    "contactUs": "Contact Support",
+    "getInTouch": "Get in Touch",
+    "sendMessage": "Send Request",
+    "login": "Log in",
+    "signup": "Sign up",
+    "signIn": "Sign In",
+    "createAccount": "Create Account",
+    "localTime": "Local Time",
+    "back": "Back",
+    "continue": "Continue",
+    "submit": "Request Quote"
+  },
+  "Navigation": {
+    "flights": "Flights",
+    "destinations": "Destinations",
+    "experiences": "Experiences",
+    "aboutUs": "About",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "slides": {
+      "1": {
+        "subheading": "Seamless Travel",
+        "heading1": "Plan",
+        "heading2": "Flights",
+        "description": "Tell us your origin and dates. We'll manually source the best routes and fares to Rwanda for you."
+      },
+      "2": {
+        "subheading": "Premium Stays",
+        "heading1": "Request",
+        "heading2": "Hotels",
+        "description": "Curated accommodations verified for quality and comfort. We'll secure your room at the best available rate."
+      },
+      "3": {
+        "subheading": "Explore Freely",
+        "heading1": "Hire",
+        "heading2": "Vehicles",
+        "description": "Rugged 4x4s or luxury sedans. Choose your preference and we'll arrange the perfect ride with or without a driver."
+      },
+      "4": {
+        "subheading": "Expert Guidance",
+        "heading1": "Source",
+        "heading2": "Guides",
+        "description": "Connect with local experts who know every trail and hidden gem. We'll match you with the right specialist."
+      },
+      "5": {
+        "subheading": "Complete Packages",
+        "heading1": "Your",
+        "heading2": "Itinerary",
+        "description": "Bundle flights, hotels, and experiences. Receive a comprehensive quote and itinerary within 48 hours."
+      }
+    },
+    "location": "Kigali Int. Airport",
+    "coordinates": "1°58'S, 30°08'E"
+  },
+  "SocialProof": {
+    "tagline": "Partnered with leading airlines"
+  },
+  "Services": {
+    "overline": "Complete Your Trip",
+    "title": "Add-Ons",
+    "description": "Enhance your flight with premium accommodation, reliable transport, and expert local guides.",
+    "items": {
+      "hotels": {
+        "title": "Book Stays",
+        "description": "Hotels, lodges & BnBs."
+      },
+      "experiences": {
+        "title": "Rent Vehicles",
+        "description": "Self-drive or chauffeur options."
+      },
+      "transfers": {
+        "title": "Hire Guides",
+        "description": "Certified local experts."
+      }
+    }
+  },
+  "PopularRoutes": {
+    "overline": "Top Routes",
+    "title": "Popular Flights",
+    "description": "Most booked routes to Kigali. Real-time pricing from partner airlines.",
+    "fromLabel": "From",
+    "direct": "Direct",
+    "oneStop": "1 Stop",
+    "searchRoute": "Search this route"
+  },
+  "Destinations": {
+    "overline": "Popular Routes",
+    "title": "Fly To",
+    "description": "Direct connections to Rwanda's most visited regions. Book your flight and accommodation in one go.",
+    "regions": {
+      "volcanoes": {
+        "name": "Musanze (VNP)",
+        "subtitle": "45m Flight / 2h Drive"
+      },
+      "akagera": {
+        "name": "Akagera (ANP)",
+        "subtitle": "30m Flight / 2.5h Drive"
+      },
+      "nyungwe": {
+        "name": "Kamembe (NNP)",
+        "subtitle": "35m Flight"
+      },
+      "kivu": {
+        "name": "Rubavu (Gisenyi)",
+        "subtitle": "35m Flight"
+      },
+      "kigali": {
+        "name": "Kigali City",
+        "subtitle": "International Hub"
+      }
+    }
+  },
+  "HowItWorks": {
+    "overline": "Expert Logistics",
+    "title": "Plan Quote Confirm Go",
+    "description": "Our streamlined process for custom African travel.",
+    "steps": {
+      "1": {
+        "title": "Share Your Plan",
+        "description": "Tell us your travel dates, origin, and preferences through our interactive planner."
+      },
+      "2": {
+        "title": "Expert Sourcing",
+        "description": "Our specialists manually find the best real-time fares and service availability for you."
+      },
+      "3": {
+        "title": "Receive Quote",
+        "description": "Within 48 hours, you'll receive a detailed itinerary with finalized prices for approval."
+      },
+      "4": {
+        "title": "Secure Booking",
+        "description": "Confirm your plan with a single payment. We handle all ground logistics and tickets."
+      }
+    }
+  },
+  "Testimonials": {
+    "overline": "What They Say",
+    "title": "Traveler Stories",
+    "description": "Real stories from real trips. See why thousands of adventurers choose Vizit Africa.",
+    "items": {
+      "1": {
+        "name": "Sarah Mitchell",
+        "role": "Adventure Traveler",
+        "country": "United Kingdom",
+        "content": "Vizit Africa made our gorilla trekking dream come true. The logistics were flawless, and our guide Jean-Pierre was incredibly knowledgeable. Highly recommended!"
+      },
+      "2": {
+        "name": "John Davis",
+        "role": "Business Traveler",
+        "country": "USA",
+        "content": "I needed a quick car rental and hotel for a conference in Kigali. Their team arranged everything within hours. Professional, reliable, and excellent service."
+      },
+      "3": {
+        "name": "Aisha Mohammed",
+        "role": "Family Vacation",
+        "country": "Kenya",
+        "content": "Traveling with kids can be stressful, but Vizit Africa handled everything. The Lake Kivu resort they suggested was perfect for our family. We'll be back!"
+      },
+      "4": {
+        "name": "Marcus Chen",
+        "role": "Solo Explorer",
+        "country": "Singapore",
+        "content": "As a solo traveler, safety was my priority. Their local guides made me feel completely at ease while showing me hidden gems I'd never find on my own."
+      },
+      "5": {
+        "name": "Emma Laurent",
+        "role": "Photographer",
+        "country": "France",
+        "content": "The golden hour at Akagera was magical. They knew exactly where to position us for the best shots. My portfolio has never looked better!"
+      }
+    }
+  },
+  "WhyUs": {
+    "overline": "Why Choose Us",
+    "title": "The Vizit Difference",
+    "description": "We don't just book trips; we craft personal legacies. Here is what sets our journeys apart from the rest.",
+    "stats": {
+      "travelers": { "value": "200+", "label": "Happy Travelers" },
+      "countries": { "value": "15+", "label": "Countries Served" },
+      "rating": { "value": "4.9", "label": "Average Rating" }
+    },
+    "benefits": [
+      "Real-time pricing from verified partners",
+      "Local experts with deep Rwanda knowledge",
+      "24/7 support during your trip",
+      "Flexible booking and cancellation",
+      "Transparent costs with no hidden fees"
+    ]
+  },
+  "FAQ": {
+    "overline": "Got Questions?",
+    "title": "We Have Answers",
+    "description": "Everything you need to know about booking flights and traveling to Rwanda.",
+    "cantFindAnswer": "Can't find your answer?",
+    "cantFindMobile": "Can't find what you're looking for?",
+    "contactTeam": "Contact our team",
+    "items": {
+      "1": {
+        "question": "What airlines fly to Rwanda?",
+        "answer": "RwandAir, KLM, Qatar Airways, Turkish Airlines, Ethiopian Airlines, Kenya Airways, and Brussels Airlines all serve Kigali International Airport with regular connections from major global hubs."
+      },
+      "2": {
+        "question": "How far in advance should I book my flight?",
+        "answer": "For the best fares, book 6-8 weeks ahead. Peak season (June-September, December-February) fills up fast — book 2-3 months early. Last-minute deals are occasionally available."
+      },
+      "3": {
+        "question": "Do I need a visa to visit Rwanda?",
+        "answer": "Most nationalities can obtain a visa on arrival or e-visa. African Union passport holders and citizens of some countries enter visa-free. We'll help you understand your specific requirements."
+      },
+      "4": {
+        "question": "Can I add a hotel or car to my flight booking?",
+        "answer": "Yes! After selecting your flight, you can add hotels, car rentals, and local guides as optional add-ons — all in one booking flow."
+      },
+      "5": {
+        "question": "What's the baggage allowance?",
+        "answer": "Baggage allowance varies by airline and class. Economy typically includes 23kg checked + 7kg carry-on. Business class allows 32kg+. We display the allowance for each flight in the search results."
+      },
+      "6": {
+        "question": "Can I change or cancel my flight?",
+        "answer": "Yes! Most bookings can be modified up to 48 hours before departure. Cancellation policies depend on the airline and fare class. We clearly display flexibility options during booking."
+      },
+      "7": {
+        "question": "Do you offer multi-city flights?",
+        "answer": "Absolutely. Search for multi-city itineraries to combine Kigali with Nairobi, Addis Ababa, or other African destinations. Great for regional exploration."
+      },
+      "8": {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept all major credit cards (Visa, MasterCard, American Express), bank transfers, and mobile money (MTN MoMo, Airtel Money). Payment plans are available for larger bookings."
+      }
+    }
+  },
+  "CTA": {
+    "overline": "Ready to explore?",
+    "title": "Start Your",
+    "titleHighlight": "Journey",
+    "description": "Receive a personalized itinerary and final quote within 48 hours. Expertly crafted for your perfect stay.",
+    "startPlanning": "Start Planning",
+    "contactTeam": "Contact Support",
+    "concierge": "Group Bookings",
+    "emailUs": "Email Support",
+    "whatsapp": "Chat with Agent"
+  },
+  "Footer": {
+    "tagline": "Your trusted Rwanda travel partner. Professional planning for unforgettable African experiences.",
+    "explore": "Explore",
+    "company": "Company",
+    "contact": "Contact",
+    "links": {
+      "tripsPackages": "Trips & Packages",
+      "customItineraries": "Custom Itineraries",
+      "gallery": "Gallery",
+      "faq": "FAQ",
+      "aboutUs": "About Us",
+      "contactUs": "Contact",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service"
+    },
+    "copyright": "© 2025 Vizit Africa. All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "About": {
+    "established": "Established 2018",
+    "title": "Vizit Logistics",
+    "intro1": "Global standards, local expertise.",
+    "intro2": "Vizit Africa is a fully integrated travel logistics partner. We control the entire value chain from fleet management to hotel partnerships.",
+    "intro3": "Reliability is our currency. We deliver seamless execution for complex itineraries.",
+    "guidesTitle": "Our Infrastructure",
+    "guidesDescription": "Private fleet. Verified accommodation partners. 24/7 Operations Center.",
+    "startJourney": "Partner With Us",
+    "values": {
+      "1": {
+        "title": "Respect",
+        "description": "We honor the land, the wildlife, and the communities we visit. Every footprint we leave is mindful."
+      },
+      "2": {
+        "title": "Authenticity",
+        "description": "We don't stage experiences. We facilitate genuine connections with the real people and culture of Rwanda."
+      },
+      "3": {
+        "title": "Impact",
+        "description": "Tourism is a force for good. A portion of every journey goes directly to community upliftment."
+      },
+      "4": {
+        "title": "Excellence",
+        "description": "From the vehicle you ride in to the coffee you drink, we obsess over every detail of your journey."
+      }
+    }
+  },
+  "Contact": {
+    "openStatus": "Open for New Adventures",
+    "title": "24/7 Support",
+    "titleSub": "Center",
+    "description": "Our operations team is on standby to assist with bookings, itinerary changes, and on-ground logistics.",
+    "emailUs": "Email Support",
+    "whatsapp": "WhatsApp",
+    "visitUs": "Visit Us",
+    "address": "Kigali Heights, 4th Floor",
+    "addressSub": "KG 7 Ave, Kigali, Rwanda",
+    "formTitle": "Send us a message",
+    "formDescription": "Fill out the form below and our team will get back to you within 24 hours.",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "emailAddress": "Email Address",
+    "phoneNumber": "Phone Number",
+    "message": "Message",
+    "messagePlaceholder": "Tell us about your travel plans...",
+    "contactDetails": "Contact Details",
+    "office": "Office"
+  },
+  "Auth": {
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Sign in to access your curated itinerary.",
+      "emailLabel": "Email Address",
+      "passwordLabel": "Password",
+      "forgot": "Forgot?",
+      "orContinue": "Or continue with",
+      "adminAccess": "Admin Access",
+      "noAccount": "New to Vizit Africa?",
+      "createAccount": "Create an account"
+    },
+    "signup": {
+      "title": "Start Your Journey",
+      "subtitle": "Create an account to begin planning your legacy trip.",
+      "fullName": "Full Name",
+      "phoneNumber": "Phone Number",
+      "emailLabel": "Email Address",
+      "passwordLabel": "Password",
+      "confirmPassword": "Confirm Password",
+      "haveAccount": "Already have an account?",
+      "signIn": "Sign in"
+    },
+    "verifyEmail": {
+      "title": "Verify Email",
+      "success": "Email verified successfully",
+      "error": "Invalid verification code",
+      "backToLogin": "Back to Login",
+      "goToProfile": "Go to Profile"
+    }
+  },
+  "ServicesPage": {
+    "overline": "The Index",
+    "title": "Our Services",
+    "description": "Curated accommodations, reliable transport, and expert guides. Everything you need for the perfect journey.",
+    "searchPlaceholder": "Search services...",
+    "sort": "Sort:",
+    "categories": {
+      "all": "All",
+      "flights": "Flights",
+      "hotels": "Hotels",
+      "bnbs": "BnBs",
+      "carRentals": "Car Rentals",
+      "guides": "Guides"
+    },
+    "sortOptions": {
+      "recommended": "Recommended",
+      "priceLowHigh": "Price: Low to High",
+      "priceHighLow": "Price: High to Low",
+      "az": "A-Z"
+    },
+    "noResults": "No services found matching your criteria.",
+    "bookService": "Book This Service",
+    "items": {
+      "rwandair-direct": {
+        "title": "RwandAir Direct",
+        "description": "Daily direct flights from London, Brussels, and Dubai.",
+        "details": [
+          "Dreamliner Business Class.",
+          "Generous baggage allowance.",
+          "Winne of 'Best Airline Staff'.",
+          "Seamless connections."
+        ]
+      },
+      "klm-royal": {
+        "title": "KLM Royal Dutch",
+        "description": "Reliable connections via Amsterdam Schiphol.",
+        "details": [
+          "Daily flights.",
+          "World Class Service.",
+          "Sustainability focus.",
+          "SkyTeam Alliance Member."
+        ]
+      },
+      "the-retreat": {
+        "title": "The Retreat by Heaven",
+        "description": "Kigali's premier luxury boutique hotel with solar-heated pools.",
+        "details": [
+          "11 Luxury Pool Villas.",
+          "Fusion Restaurant & Bar.",
+          "Wellness Spa & Gym.",
+          "Located in peaceful Kiyovu."
+        ]
+      },
+      "one-and-only": {
+        "title": "One&Only Gorilla's Nest",
+        "description": "An exclusive front-row seat to the mountain gorillas.",
+        "details": [
+          "Nestled in Eucalyptus forest.",
+          "Private lodges with fireplaces.",
+          "Infinity pool overlooking volcanoes.",
+          "Helipad access."
+        ]
+      },
+      "kigali-soul": {
+        "title": "Kigali Soul Guesthouse",
+        "description": "A vibrant, artistic stay in the heart of Nyamirambo.",
+        "details": [
+          "Locally crafted furniture.",
+          "Rooftop terrace with city views.",
+          "Home-cooked breakfast included.",
+          "Walking distance to milk bars."
+        ]
+      },
+      "lavender-home": {
+        "title": "The Lavender Home",
+        "description": "Cozy, family-run bed and breakfast near the convention center.",
+        "details": [
+          "Lush garden setting.",
+          "High-speed fiber internet.",
+          "Airport shuttle available.",
+          "Quiet residential neighborhood."
+        ]
+      },
+      "land-cruiser-v8": {
+        "title": "Toyota Land Cruiser V8",
+        "description": "The ultimate safari vehicle for any terrain.",
+        "details": [
+          "Pop-up roof for game viewing.",
+          "Automatic Transmission.",
+          "Includes comprehensive insurance.",
+          "Driver available on request."
+        ]
+      },
+      "rav4-hire": {
+        "title": "Toyota RAV4 (New Model)",
+        "description": "Perfect for city driving and light off-road adventures.",
+        "details": [
+          "Fuel efficient.",
+          "Compact SUV comfort.",
+          "Bluetooth Audio System.",
+          "Unlimited mileage included."
+        ]
+      },
+      "guide-alex": {
+        "title": "Alex - Expert Birder",
+        "description": "Specializing in the avian life of Akagera and Nyungwe.",
+        "details": [
+          "10+ years field experience.",
+          "High-end spotting scope provided.",
+          "Photography assistance.",
+          "Fluent in English and French."
+        ]
+      },
+      "guide-sarah": {
+        "title": "Sarah - Cultural Historian",
+        "description": "Unraveling the deep history and future of Kigali.",
+        "details": [
+          "Curated museum tours.",
+          "Art gallery hopping.",
+          "Contemporary history focus.",
+          "Private vehicle included."
+        ]
+      }
+    }
+  },
+  "Experiences": {
+    "overline": "The Catalog",
+    "title": "Curated Experiences",
+    "categories": {
+      "wildlifeNature": "Wildlife & Nature",
+      "cultureLeisure": "Culture & Leisure",
+      "adventure": "Adventure"
+    },
+    "labels": {
+      "location": "Location",
+      "duration": "Duration",
+      "startingFrom": "Starting From",
+      "requestQuote": "Request Quote"
+    },
+    "filters": {
+      "location": "Location",
+      "priceRange": "Price Range",
+      "duration": "Duration",
+      "difficulty": "Difficulty"
+    },
+    "items": {
+      "gorilla-trekking": {
+        "title": "Gorilla Trekking",
+        "description": "A once-in-a-lifetime encounter with the majestic mountain gorillas in their natural habitat. Trek through the misty forests of the Virunga volcanoes.",
+        "location": "Volcanoes National Park",
+        "duration": "1 Packaged Day"
+      },
+      "akagera-safari": {
+        "title": "Akagera Game Drive",
+        "description": "Spot the Big Five (Lions, Leopards, Rhinos, Elephants, Buffalos) in Rwanda's only savannah park. Enjoy boat trips on Lake Ihema.",
+        "location": "Akagera National Park",
+        "duration": "2 Days / 1 Night"
+      },
+      "nyungwe-canopy": {
+        "title": "Canopy Walk & Chimps",
+        "description": "Walk 60 meters above the forest floor on the famous canopy walkway and track chimpanzees in one of Africa's oldest rainforests.",
+        "location": "Nyungwe Forest",
+        "duration": "2 Days"
+      },
+      "kigali-city-tour": {
+        "title": "Kigali Cultural Tour",
+        "description": "Explore the vibrant heart of Rwanda. Visit the Kigali Genocide Memorial, Kimironko Market, and art galleries to understand the country's past and present.",
+        "location": "Kigali City",
+        "duration": "Full Day"
+      },
+      "lake-kivu-relax": {
+        "title": "Lake Kivu Retreat",
+        "description": "Unwind on the sandy shores of Lake Kivu. Enjoy boat rides, coffee tours, and stunning sunsets at this beautiful rift valley lake.",
+        "location": "Rubavu / Karongi",
+        "duration": "3 Days"
+      },
+      "bisoke-hike": {
+        "title": "Mount Bisoke Hike",
+        "description": "Challenging but rewarding hike to the summit of Mount Bisoke, featuring a beautiful crater lake at the top.",
+        "location": "Musanze",
+        "duration": "1 Day"
+      }
+    }
+  },
+  "Gallery": {
+    "overline": "The Collection",
+    "title": "Our Fleet & Stays",
+    "description": "Inspect the hardware. We own our fleet and partner only with the best.",
+    "filterBy": "Filter By",
+    "featured": {
+      "overline": "Featured • Wildlife",
+      "title": "Golden Plains of Akagera",
+      "description": "Where the savannah meets the sky. Witness the majestic Big Five in their natural habitat."
+    },
+    "quote": {
+      "overline": "Voices of Rwanda",
+      "text": "In the heart of Africa, every landscape tells a story of resilience and beauty."
+    },
+    "categories": {
+      "all": "All",
+      "fleet": "Fleet",
+      "stays": "Stays",
+      "wildlife": "Wildlife",
+      "nature": "nature",
+      "culture": "culture",
+      "adventure": "adventure",
+      "relax": "relax",
+      "urban": "urban"
+    },
+    "items": {
+      "1": { "alt": "Luxury SUV Interior", "caption": "Fleet Comfort" },
+      "2": { "alt": "Safari Land Cruiser", "caption": "Off-road Ready" },
+      "3": { "alt": "Business Class Seat", "caption": "Premium Air" },
+      "4": { "alt": "The Retreat", "caption": "Kigali Luxury" },
+      "5": { "alt": "One&Only", "caption": "Mountain Views" },
+      "6": { "alt": "Bisate Lodge", "caption": "Volcano Base" },
+      "7": { "alt": "Akagera Game Drive", "caption": "Wildlife Spotting" },
+      "8": { "alt": "Gorilla Encounter", "caption": "Primate Trek" },
+      "9": { "alt": "Helicopter Transfer", "caption": "Scenic Route" },
+      "10": { "alt": "Private Dining", "caption": "Exclusive Service" },
+      "11": { "alt": "Canopy Walk", "caption": "Rainforest View" },
+      "12": { "alt": "Lake Kivu Boat", "caption": "Water Transport" }
+    }
+  },
+  "Meta": {
+    "home": {
+      "title": "Vizit Africa | Book Flights to Rwanda & Africa",
+      "description": "Find and book the best flights to Rwanda. Add hotels, car rentals, and local guides to complete your African adventure."
+    },
+    "about": {
+      "title": "About Us | Vizit Africa",
+      "description": "Learn about our mission to provide authentic Rwanda travel experiences."
+    },
+    "contact": {
+      "title": "Contact Us | Vizit Africa",
+      "description": "Get in touch with our travel experts to plan your Rwanda adventure."
+    },
+    "services": {
+      "title": "Our Services | Vizit Africa",
+      "description": "Explore our curated hotels, car rentals, and local guides."
+    }
+  },
+  "PlanTrip": {
+    "header": {
+      "title": "Plan Your Trip",
+      "description": "Customize your perfect African adventure. We'll handle the details while you focus on the journey."
+    },
+    "steps": {
+      "flight": "Flight",
+      "addOns": "Add-Ons",
+      "travelerDetails": "Traveler Details",
+      "review": "Review"
+    },
+    "tripDetails": {
+      "title": "Trip Details",
+      "subtitle": "Tell us where you're coming from and when",
+      "departingFrom": "Departing From",
+      "departingPlaceholder": "e.g. New York, London, Dubai",
+      "arrival": "Arrival in Rwanda",
+      "departure": "Departure from Rwanda",
+      "pickDate": "Pick a date",
+      "adults": "Adults",
+      "children": "Children (0-12)",
+      "tripPurpose": "Trip Purpose",
+      "purposes": {
+        "leisure": "Leisure",
+        "business": "Business",
+        "honeymoon": "Honeymoon",
+        "family": "Family",
+        "adventure": "Adventure",
+        "other": "Other"
+      },
+      "specialRequests": "Special Requests (Optional)",
+      "requestsPlaceholder": "Any dietary requirements, accessibility needs, or special occasions...",
+      "continue": "Continue to Traveler Details"
+    },
+    "flight": {
+      "title": "Find Your Flight",
+      "subtitle": "Start your journey with the best flight options to Rwanda.",
+      "from": "From",
+      "to": "To",
+      "departure": "Departure",
+      "travelers": "Travelers",
+      "search": "Search Flights",
+      "searching": "Searching...",
+      "flightsFound": "Flights Found",
+      "perPerson": "Prices per person",
+      "select": "Select",
+      "selected": "Selected",
+      "skip": "Skip flights",
+      "skipForNow": "Skip for now",
+      "findFlights": "Find Flights",
+      "noFlights": "No flights found",
+      "tryAgain": "Try changing your search criteria"
+    },
+    "travelerDetails": {
+      "title": "Traveler Details",
+      "subtitle": "How can we reach you about your booking?",
+      "fullName": "Full Name",
+      "namePlaceholder": "John Doe",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "phone": "Phone (Optional)",
+      "phonePlaceholder": "+1 234 567 8900",
+      "continue": "Continue to Add-Ons"
+    },
+    "addOns": {
+      "tabs": {
+        "hotels": "Hotels",
+        "cars": "Cars",
+        "guides": "Guides"
+      },
+      "filters": {
+        "search": "Search",
+        "price": "Price",
+        "stars": "Stars",
+        "category": "Category",
+        "all": "All",
+        "budget": "Budget (<$150)",
+        "mid": "Mid ($150-$200)",
+        "luxury": "Luxury (>$200)",
+        "stars4plus": "4 Stars & Up",
+        "stars5": "5 Stars"
+      },
+      "guidesAlert": "Guides are optional but highly recommended for first-time visitors!",
+      "noHotels": "No hotels match your filters",
+      "noCars": "No vehicles match your filters",
+      "reviewBooking": "Review Booking"
+    },
+    "review": {
+      "title": "Review Your Trip",
+      "subtitle": "Please review your preferences. Our experts will manually source the best flight routes and final service prices for your personalized itinerary.",
+      "alert": "After submitting, we'll find the best real-time options and send you a finalized quote within 48 hours.",
+      "submit": "Request Quote Now"
+    },
+    "summary": {
+      "title": "Your Trip",
+      "dates": "Dates",
+      "travelers": "Travelers",
+      "accommodation": "Accommodation",
+      "vehicle": "Vehicle",
+      "guide": "Guide",
+      "subtotal": "Subtotal",
+      "serviceFee": "Service Fee (5%)",
+      "total": "Total Estimated",
+      "perNight": "/ night",
+      "perDay": "/ day",
+      "withDriver": "w/ Driver",
+      "nights": "nights",
+      "days": "days",
+      "destination": "Destination",
+      "infant": "infant",
+      "infants": "infants",
+      "oneWay": "One Way",
+      "roundTrip": "Round Trip"
+    },
+    "data": {
+      "amenities": {
+        "WiFi": "WiFi",
+        "Pool": "Pool",
+        "Restaurant": "Restaurant",
+        "Gym": "Gym",
+        "Spa": "Spa",
+        "Bar": "Bar",
+        "Parking": "Parking",
+        "Garden": "Garden",
+        "Rooftop Bar": "Rooftop Bar",
+        "Business Center": "Business Center",
+        "Butler Service": "Butler Service"
+      },
+      "features": {
+        "A/C": "A/C",
+        "Bluetooth": "Bluetooth",
+        "USB": "USB",
+        "4WD": "4WD",
+        "GPS": "GPS",
+        "Premium Sound": "Premium Sound",
+        "Large Storage": "Large Storage",
+        "USB Charging": "USB Charging",
+        "Safety Pack": "Safety Pack",
+        "Premium Leather": "Premium Leather",
+        "Premium Interior": "Premium Interior",
+        "WiFi": "WiFi"
+      },
+      "carTypes": {
+        "sedan": "Sedan",
+        "suv": "SUV",
+        "van": "Van"
+      },
+      "guideTypes": {
+        "f1": "Full-Day Guide",
+        "h1": "Half-Day Guide",
+        "s1": "Safari Specialist"
+      },
+      "carAttributes": {
+        "Automatic": "Automatic",
+        "Manual": "Manual",
+        "Petrol": "Petrol",
+        "Diesel": "Diesel",
+        "Hybrid": "Hybrid"
+      }
+    },
+    "confirmation": {
+      "title": "Quote Request Received!",
+      "subtitle": "We've received your trip plan and our team is already sourcing the best flight and service options for you.",
+      "referenceNumber": "Reference Number",
+      "whatNext": "What happens next?",
+      "steps": {
+        "1": {
+          "title": "Manual Sourcing (48hrs)",
+          "description": "Our travel specialists will manually find the best real-time flight fares and service availability based on your preferences."
+        },
+        "2": {
+          "title": "Receive Your Quote",
+          "description": "You'll receive a detailed itinerary with finalized pricing and a payment link via email within 2 business days."
+        }
+      },
+      "dashboardButton": "Go to Dashboard",
+      "homeButton": "Return Home"
+    }
+  },
+  "Admin": {
+    "nav": {
+      "brand": "Vizit Admin",
+      "create": "Create",
+      "createService": "Create Service",
+      "createVendor": "Create Vendor",
+      "overview": "Overview",
+      "requests": "Requests",
+      "bookings": "Bookings",
+      "inventory": "Inventory",
+      "settings": "Settings",
+      "publicSite": "Public Site",
+      "logout": "Logout"
+    },
+    "dashboard": {
+      "title": "Admin Dashboard",
+      "subtitle": "Manage travel requests and packages",
+      "stats": {
+        "pending": "Pending Requests",
+        "quoted": "Quoted",
+        "confirmed": "Confirmed"
+      },
+      "overview": "Overview",
+      "requests": "Requests",
+      "recentRequests": {
+        "title": "Recent Requests",
+        "travelers": "travelers",
+        "to": "to",
+        "createPackage": "Create Package",
+        "viewPackage": "View Package"
+      }
+    },
+    "requests": {
+      "title": "Travel Requests",
+      "subtitle": "View and manage incoming travel requests",
+      "overview": "Overview",
+      "requests": "Requests",
+      "table": {
+        "customer": "Customer",
+        "dates": "Travel Dates",
+        "to": "to",
+        "services": "Services",
+        "status": "Status",
+        "created": "Created",
+        "actions": "Actions",
+        "createPackage": "Create Package",
+        "view": "View",
+        "badges": {
+          "flights": "Flights",
+          "hotels": "Hotels",
+          "car": "Car",
+          "guide": "Guide"
+        }
+      }
+    },
+    "bookings": {
+      "title": "Confirmed Bookings",
+      "subtitle": "Manage and fulfill confirmed travel bookings",
+      "card": {
+        "paid": "Paid",
+        "travelers": "travelers",
+        "badges": {
+          "flight": "Flight",
+          "hotel": "Hotel",
+          "car": "Car",
+          "guide": "Guide"
+        },
+        "manageFulfillment": "Manage Fulfillment"
+      },
+      "empty": {
+        "title": "No confirmed bookings yet",
+        "description": "Bookings will appear here once customers complete payment."
+      },
+      "fulfill": {
+        "back": "Back to Bookings",
+        "title": "Booking Fulfillment",
+        "paid": "Paid",
+        "downloadInvoice": "Download Invoice",
+        "progress": {
+          "title": "Fulfillment Progress"
+        },
+        "actions": {
+          "title": "Action Items",
+          "uploadTickets": "Upload Flight Tickets",
+          "confirmHotel": "Confirm Hotel Reservation",
+          "issueCarVoucher": "Issue Car Voucher",
+          "finalizeItinerary": "Finalize Guide Itinerary",
+          "sendDocuments": "Send Final Documents to Client",
+          "complete": "Mark Booking Complete"
+        },
+        "customer": {
+          "title": "Customer Details",
+          "name": "Name",
+          "email": "Email",
+          "phone": "Phone"
+        },
+        "payment": {
+          "title": "Payment Summary",
+          "total": "Total Amount",
+          "method": "Paid via",
+          "date": "Date",
+          "status": "Paid in Full"
+        }
+      }
+    },
+    "inventory": {
+      "title": "Inventory Management",
+      "subtitle": "Manage your travel assets and partner offerings.",
+      "searchPlaceholder": "Search inventory...",
+      "addNew": "Add New",
+      "tabs": {
+        "hotels": "Hotels",
+        "cars": "Cars",
+        "guides": "Guides",
+        "flights": "Flights"
+      },
+      "columns": {
+        "name": "Name",
+        "location": "Location",
+        "rating": "Rating",
+        "pricePerNight": "Price/Night",
+        "vehicle": "Vehicle",
+        "type": "Type",
+        "capacity": "Capacity",
+        "pricePerDay": "Price/Day",
+        "languages": "Languages",
+        "experience": "Experience",
+        "years": "Years",
+        "flight": "Flight",
+        "route": "Route",
+        "time": "Time",
+        "price": "Price",
+        "seats": "Seats"
+      }
+    },
+    "packages": {
+      "createTitle": "Create Custom Package",
+      "editTitle": "Edit Package",
+      "subtitle": "Build a custom itinerary for",
+      "back": "Back to Requests",
+      "tabs": {
+        "itinerary": "Itinerary",
+        "pricing": "Pricing & Inclusions",
+        "documents": "Documents"
+      },
+      "details": {
+        "title": "Request Details",
+        "status": "Status",
+        "travelers": "Travelers",
+        "dates": "Dates",
+        "customer": "Customer",
+        "services": "Services Requested",
+        "notes": "Notes"
+      },
+      "actions": {
+        "saveDraft": "Save Draft",
+        "sendQuote": "Send Quote",
+        "add": "Add",
+        "options": "Options"
+      },
+      "units": {
+        "perNight": "/night",
+        "perDay": "/day",
+        "passengers": "passengers"
+      }
+    },
+
+    "Languages": {
+      "en": "English",
+      "fr": "Français",
+      "es": "Español",
+      "de": "Deutsch",
+      "pt": "Português",
+      "ar": "العربية",
+      "he": "עברית"
+    },
+    "createService": {
+      "title": "Create Service",
+      "subtitle": "Create a new service",
+      "back": "Back to Services"
+    },
+    "createVendor": {
+      "title": "Create Vendor",
+      "subtitle": "Create a new vendor",
+      "back": "Back to Vendors"
+    }
+  },
+  "Profile": {
+    "header": {
+      "title": "Traveler Profile",
+      "subtitle": "Sarah's Journey",
+      "signOut": "Sign Out"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "trips": "My Trips",
+      "saved": "Saved",
+      "settings": "Settings"
+    },
+    "overview": {
+      "nextTrip": {
+        "label": "Up Next",
+        "imageAlt": "Next Trip",
+        "daysLeft": "Days Left",
+        "status": "Status",
+        "confirmed": "Confirmed",
+        "travelers": "Travelers",
+        "adults": "Adults"
+      },
+      "pendingRequests": {
+        "title": "Pending Requests"
+      },
+      "stats": {
+        "title": "Your Stats",
+        "trips": "Trips Taken",
+        "days": "Days Traveled",
+        "reviews": "Reviews"
+      }
+    },
+    "trips": {
+      "title": "Trip History",
+      "planNew": "Plan New Trip",
+      "upcoming": "Upcoming",
+      "viewDetails": "View Details"
+    },
+    "saved": {
+      "emptyTitle": "No Saved Items",
+      "emptyDescription": "Items you bookmark will appear here."
+    },
+    "settings": {
+      "title": "Account Settings",
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "save": "Save Changes"
+    }
+  },
+  "LandingExperiences": {
+    "overline": "Curated Experiences",
+    "title": "Journey Through\nThe Landscape",
+    "cta": "Explore",
+    "items": {
+      "1": {
+        "title": "Mountain Gorillas",
+        "location": "Volcanoes National Park",
+        "description": "Face-to-face encounters with gentle giants."
+      },
+      "2": {
+        "title": "Chimpanzee Trekking",
+        "location": "Nyungwe Forest",
+        "description": "Ancient rainforests teeming with primates."
+      },
+      "3": {
+        "title": "Game Drive Safari",
+        "location": "Akagera National Park",
+        "description": "Lions, rhinos, and elephants in the savannah."
+      },
+      "4": {
+        "title": "Lake Kivu Relaxation",
+        "location": "Western Province",
+        "description": "Unwind on the shores of Rwanda's largest lake."
+      },
+      "5": {
+        "title": "Kigali Cultural Tour",
+        "location": "Kigali City",
+        "description": "Vibrant markets, art galleries, and history."
+      }
+    }
+  },
+  "LandingGallery": {
+    "overline": "Visual Stories",
+    "title": "Captured \nMoments",
+    "description": "See the world through the eyes of our travelers. From luxury stays to wild adventures.",
+    "viewAll": "View Full Gallery",
+    "items": {
+      "1": { "alt": "Imigongo Art", "caption": "Cultural Heritage" },
+      "2": { "alt": "Kigali Convention Center", "caption": "Modern Kigali" },
+      "3": { "alt": "Tea Plantation", "caption": "Nyungwe Tea" },
+      "4": { "alt": "Gorilla Trekking", "caption": "Once in a Lifetime" },
+      "5": { "alt": "Safari Sunset", "caption": "Golden Plains" },
+      "6": { "alt": "Canopy Walk", "caption": "Above the Trees" }
+    }
+  }
+}

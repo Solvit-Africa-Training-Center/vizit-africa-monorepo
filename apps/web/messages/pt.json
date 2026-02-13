@@ -1,0 +1,1044 @@
+{
+  "About": {
+    "established": "Estabelecido 2018",
+    "guidesDescription": "Locais. Contadores de histórias. Especialistas. Conheça as pessoas que melhor conhecem Ruanda.",
+    "guidesTitle": "Os Guias",
+    "intro1": "Nós não apenas visitamos.",
+    "intro2": "Nós imergimos. A Vizit Africa nasceu de uma crença simples, mas radical: que viajar deveria ser mais do que turismo — deveria ser comovente.",
+    "intro3": "Removemos as camadas artificiais do turismo para revelar o coração cru e pulsante de Ruanda.",
+    "startJourney": "Comece Sua Jornada",
+    "title": "A História da Vizit",
+    "values": {
+      "1": {
+        "description": "Honramos a terra, a vida selvagem e as comunidades que visitamos. Cada pegada que deixamos é consciente.",
+        "title": "Respeito"
+      },
+      "2": {
+        "description": "Não encenamos experiências. Facilitamos conexões genuínas com as pessoas reais e a cultura de Ruanda.",
+        "title": "Autenticidade"
+      },
+      "3": {
+        "description": "O turismo é uma força para o bem. Uma parte de cada jornada vai diretamente para a melhoria da comunidade.",
+        "title": "Impacto"
+      },
+      "4": {
+        "description": "Do veículo em que você viaja ao café que bebe, somos obcecados por cada detalhe da sua jornada.",
+        "title": "Excelência"
+      }
+    }
+  },
+  "Admin": {
+    "Languages": {
+      "ar": "العربية",
+      "de": "Deutsch",
+      "en": "English",
+      "es": "Español",
+      "fr": "Français",
+      "he": "עברית",
+      "pt": "Português"
+    },
+    "bookings": {
+      "card": {
+        "badges": {
+          "car": "Carro",
+          "flight": "Voo",
+          "guide": "Guia",
+          "hotel": "Hotel"
+        },
+        "manageFulfillment": "Gerenciar Cumprimento",
+        "paid": "Pago",
+        "travelers": "Viajantes"
+      },
+      "empty": {
+        "description": "As reservas aparecerão aqui assim que os clientes concluírem o pagamento.",
+        "title": "Ainda não há reservas confirmadas"
+      },
+      "fulfill": {
+        "actions": {
+          "complete": "Marcar Reserva como Completa",
+          "confirmHotel": "Confirmar Reserva de Hotel",
+          "finalizeItinerary": "Finalizar Itinerário",
+          "issueCarVoucher": "Emitir Voucher de Carro",
+          "sendDocuments": "Enviar Documentos Finais",
+          "title": "Ações Necessárias",
+          "uploadTickets": "Carregar Bilhetes Aéreos"
+        },
+        "back": "Voltar para Reservas",
+        "customer": {
+          "email": "Email",
+          "name": "Nome",
+          "phone": "Telefone",
+          "title": "Detalhes do Cliente"
+        },
+        "downloadInvoice": "Baixar Fatura",
+        "paid": "Pago",
+        "payment": {
+          "date": "Data",
+          "method": "Pago via",
+          "status": "Totalmente Pago",
+          "title": "Resumo de Pagamento",
+          "total": "Valor Total"
+        },
+        "progress": {
+          "title": "Progresso da Gestão"
+        },
+        "title": "Gestão de Reservas"
+      },
+      "subtitle": "Gerenciar e completar reservas confirmadas",
+      "title": "Reservas Confirmadas"
+    },
+    "dashboard": {
+      "overview": "Visão Geral",
+      "recentRequests": {
+        "createPackage": "Criar Pacote",
+        "title": "Solicitações Recentes",
+        "to": "para",
+        "travelers": "viajantes",
+        "viewPackage": "Ver Pacote"
+      },
+      "requests": "Solicitações",
+      "stats": {
+        "confirmed": "Confirmado",
+        "pending": "Solicitações Pendentes",
+        "quoted": "Cotado"
+      },
+      "subtitle": "Gerenciar solicitações de viagem e pacotes",
+      "title": "Painel Admin"
+    },
+    "inventory": {
+      "addNew": "Adicionar Novo",
+      "columns": {
+        "capacity": "Capacity",
+        "experience": "Experience",
+        "flight": "Flight",
+        "languages": "Idiomas",
+        "location": "Localização",
+        "name": "Nome",
+        "price": "Preço",
+        "pricePerDay": "Preço/Dia",
+        "pricePerNight": "Preço/Noite",
+        "rating": "Classificação",
+        "route": "Route",
+        "seats": "Seats",
+        "time": "Time",
+        "type": "Tipo",
+        "vehicle": "Veículo",
+        "years": "Years"
+      },
+      "searchPlaceholder": "Pesquisar inventário...",
+      "subtitle": "Gerencie seus ativos de viagem e ofertas de parceiros.",
+      "tabs": {
+        "cars": "Carros",
+        "flights": "Voos",
+        "guides": "Guias",
+        "hotels": "Hotéis"
+      },
+      "title": "Gestão de Inventário"
+    },
+    "nav": {
+      "bookings": "Reservas",
+      "brand": "Admin Vizit",
+      "inventory": "Inventario",
+      "logout": "Sair",
+      "overview": "Visão Geral",
+      "publicSite": "Site Público",
+      "requests": "Solicitações",
+      "settings": "Configurações"
+    },
+    "packages": {
+      "actions": {
+        "add": "Adicionar",
+        "options": "Opções",
+        "saveDraft": "Salvar Rascunho",
+        "sendQuote": "Enviar Cotação"
+      },
+      "back": "Voltar para Solicitações",
+      "createTitle": "Criar Pacote Personalizado",
+      "details": {
+        "customer": "Cliente",
+        "dates": "Datas",
+        "notes": "Notas",
+        "services": "Serviços Solicitados",
+        "status": "Status",
+        "title": "Detalhes da Solicitação",
+        "travelers": "Viajantes"
+      },
+      "editTitle": "Editar Pacote",
+      "subtitle": "para",
+      "tabs": {
+        "documents": "Documentos",
+        "itinerary": "Itinerário",
+        "pricing": "Preços e Inclusões"
+      },
+      "units": {
+        "passengers": "passageiros",
+        "perDay": "/dia",
+        "perNight": "/noite"
+      }
+    },
+    "requests": {
+      "overview": "Visão Geral",
+      "requests": "Solicitações",
+      "subtitle": "Ver e gerenciar solicitações de viagem recebidas",
+      "table": {
+        "actions": "Ações",
+        "badges": {
+          "car": "Carro",
+          "flights": "Voos",
+          "guide": "Guia",
+          "hotels": "Hotéis"
+        },
+        "createPackage": "Criar Pacote",
+        "created": "Criado",
+        "customer": "Cliente",
+        "dates": "Datas de Viagem",
+        "services": "Serviços",
+        "status": "Status",
+        "to": "para",
+        "view": "Ver"
+      },
+      "title": "Solicitações de Viagem"
+    }
+  },
+  "Auth": {
+    "login": {
+      "adminAccess": "Acesso Administrativo",
+      "createAccount": "Criar uma conta",
+      "emailLabel": "Endereço de Email",
+      "forgot": "Esqueceu?",
+      "noAccount": "Novo na Vizit Africa?",
+      "orContinue": "Ou continue com",
+      "passwordLabel": "Senha",
+      "subtitle": "Entre para acessar seu itinerário curado.",
+      "title": "Bem-vindo de Volta"
+    },
+    "signup": {
+      "confirmPassword": "Confirmar Senha",
+      "emailLabel": "Endereço de Email",
+      "fullName": "Nome Completo",
+      "phoneNumber": "Número de Telefone",
+      "haveAccount": "Já tem uma conta?",
+      "passwordLabel": "Senha",
+      "signIn": "Entrar",
+      "subtitle": "Crie uma conta para começar a planejar sua viagem legado.",
+      "title": "Comece Sua Jornada"
+    }
+  },
+  "CTA": {
+    "concierge": "Concierge Direto",
+    "contactTeam": "Contactar Equipe",
+    "description": "Fuja do comum. Cuidamos da logística, licenças e acomodações de luxo. Você apenas aparece e respira.",
+    "emailUs": "Envie-nos um Email",
+    "overline": "A Jornada Começa",
+    "startPlanning": "Começar a Planejar",
+    "title": "Pronto para",
+    "titleHighlight": "Desaparecer?",
+    "whatsapp": "WhatsApp"
+  },
+  "Common": {
+    "back": "Voltar",
+    "bookNow": "Reservar Agora",
+    "brandName": "Vizit Africa",
+    "contactUs": "Contacte-nos",
+    "continue": "Continuar",
+    "createAccount": "Criar Conta",
+    "getInTouch": "Entre em Contato",
+    "learnMore": "Saiba Mais",
+    "localTime": "Hora Local",
+    "login": "Entrar",
+    "sendMessage": "Enviar Mensagem",
+    "signIn": "Entrar",
+    "signup": "Inscrever-se",
+    "startPlanning": "Começar a Planejar",
+    "submit": "Enviar",
+    "viewAll": "Ver Tudo"
+  },
+  "Contact": {
+    "address": "Kigali Heights, 4º Andar",
+    "addressSub": "Av. KG 7, Kigali, Ruanda",
+    "contactDetails": "Detalhes de Contato",
+    "description": "Tem dúvidas sobre nossos passeios ou precisa de um itinerário personalizado? Estamos aqui para ajudá-lo a planejar a experiência perfeita.",
+    "emailAddress": "Endereço de Email",
+    "emailUs": "Envie-nos um Email",
+    "firstName": "Nome",
+    "formDescription": "Preencha o formulário abaixo e nossa equipe responderá em 24 horas.",
+    "formTitle": "Envie-nos uma mensagem",
+    "lastName": "Sobrenome",
+    "message": "Mensagem",
+    "messagePlaceholder": "Conte-nos sobre seus planos de viagem...",
+    "office": "Escritório",
+    "openStatus": "Aberto para Novas Aventuras",
+    "phoneNumber": "Número de Telefone",
+    "title": "Vamos planejar sua",
+    "titleSub": "viagem legado.",
+    "visitUs": "Visite-nos",
+    "whatsapp": "WhatsApp"
+  },
+  "Destinations": {
+    "description": "De montanhas cobertas de névoa a savanas douradas, explore a beleza variada da terra das mil colinas.",
+    "overline": "Descubra Ruanda",
+    "regions": {
+      "akagera": {
+        "name": "P.N. Akagera",
+        "subtitle": "Safari Big 5"
+      },
+      "kigali": {
+        "name": "Cidade de Kigali",
+        "subtitle": "Cultura Urbana"
+      },
+      "kivu": {
+        "name": "Lago Kivu",
+        "subtitle": "Relaxamento Costeiro"
+      },
+      "nyungwe": {
+        "name": "Floresta Nyungwe",
+        "subtitle": "Rastreio de Primatas"
+      },
+      "volcanoes": {
+        "name": "P.N. dos Vulcões",
+        "subtitle": "Caminhada com Gorilas"
+      }
+    },
+    "title": "Paisagens Diversas"
+  },
+  "Experiences": {
+    "categories": {
+      "adventure": "Aventura",
+      "cultureLeisure": "Cultura e Lazer",
+      "wildlifeNature": "Vida Selvagem e Natureza"
+    },
+    "filters": {
+      "difficulty": "Dificuldade",
+      "duration": "Duração",
+      "location": "Localização",
+      "priceRange": "Faixa de Preço"
+    },
+    "items": {
+      "akagera-safari": {
+        "description": "Veja os Big Five (Leões, Leopardos, Rinocerontes, Elefantes, Búfalos) no único parque de savana de Ruanda. Desfrute de passeios de barco no Lago Ihema.",
+        "duration": "2 Dias / 1 Noite",
+        "location": "Parque Nacional Akagera",
+        "title": "Safari em Akagera"
+      },
+      "bisoke-hike": {
+        "description": "Caminhada desafiadora, mas gratificante, até o cume do Monte Bisoke, com um belo lago de cratera no topo.",
+        "duration": "1 Dia",
+        "location": "Musanze",
+        "title": "Caminhada no Monte Bisoke"
+      },
+      "gorilla-trekking": {
+        "description": "Um encontro único na vida com os majestosos gorilas da montanha em seu habitat natural. Caminhe pelas florestas enevoadas dos vulcões Virunga.",
+        "duration": "Pacote de 1 Dia",
+        "location": "Parque Nacional dos Vulcões",
+        "title": "Caminhada com Gorilas"
+      },
+      "kigali-city-tour": {
+        "description": "Explore o coração vibrante de Ruanda. Visite o Memorial do Genocídio de Kigali, o Mercado Kimironko e galerias de arte para entender o passado e presente do país.",
+        "duration": "Dia Inteiro",
+        "location": "Cidade de Kigali",
+        "title": "Tour Cultural de Kigali"
+      },
+      "lake-kivu-relax": {
+        "description": "Relaxe nas margens arenosas do Lago Kivu. Desfrute de passeios de barco, tours de café e pores do sol deslumbrantes neste belo lago do vale do rift.",
+        "duration": "3 Dias",
+        "location": "Rubavu / Karongi",
+        "title": "Retiro no Lago Kivu"
+      },
+      "nyungwe-canopy": {
+        "description": "Caminhe 60 metros acima do chão da floresta na famosa passarela de dossel e rastreie chimpanzés em uma das florestas tropicais mais antigas da África.",
+        "duration": "2 Dias",
+        "location": "Floresta Nyungwe",
+        "title": "Caminhada no Dossel e Chimpanzés"
+      }
+    },
+    "labels": {
+      "duration": "Duração",
+      "location": "Localização",
+      "requestQuote": "Solicitar Orçamento",
+      "startingFrom": "A Partir De"
+    },
+    "overline": "O Catálogo",
+    "title": "Experiências Curadas"
+  },
+  "FAQ": {
+    "cantFindAnswer": "Não consegue encontrar sua resposta?",
+    "cantFindMobile": "Não consegue encontrar o que procura?",
+    "contactTeam": "Contactar nossa equipe",
+    "description": "Tudo o que você precisa saber para planejar sua jornada inesquecível para Ruanda.",
+    "items": {
+      "1": {
+        "answer": "Recomendamos reservar com pelo menos 3-4 semanas de antecedência, especialmente se planeja licenças para gorilas que podem esgotar meses antes. Para alta temporada (junho-setembro, dezembro-fevereiro), reserve 2-3 meses antes.",
+        "question": "Com quanta antecedência devo reservar?"
+      },
+      "2": {
+        "answer": "Aceitamos todos os principais cartões de crédito (Visa, MasterCard, American Express), transferências bancárias e dinheiro móvel (MTN MoMo, Airtel Money). Planos de pagamento disponíveis para reservas maiores.",
+        "question": "Quais métodos de pagamento vocês aceitam?"
+      },
+      "3": {
+        "answer": "Sim! Você pode modificar a maioria das reservas até 48 horas antes da data de chegada. Mudanças nas licenças para gorilas estão sujeitas à disponibilidade e políticas do Conselho de Desenvolvimento de Ruanda.",
+        "question": "Posso modificar minha reserva após a confirmação?"
+      },
+      "4": {
+        "answer": "Absolutamente. Todos os nossos pacotes incluem a opção de traslado no Aeroporto Internacional de Kigali. Nossos motoristas irão encontrá-lo nas chegadas com uma placa com seu nome.",
+        "question": "Vocês fornecem traslado do aeroporto?"
+      },
+      "5": {
+        "answer": "Nossos guias fornecem serviços de dia inteiro, incluindo transporte, taxas de entrada para atrações, refeições e comentários especializados. Eles lidam com toda a logística para que você possa se concentrar na experiência.",
+        "question": "O que está incluído no serviço de guia turístico?"
+      },
+      "6": {
+        "answer": "Ruanda é um dos países mais seguros da África para turistas. Kigali é consistentemente classificada como uma das capitais mais limpas e seguras do continente.",
+        "question": "Ruanda é segura para turistas?"
+      },
+      "7": {
+        "answer": "Itens essenciais incluem: botas de caminhada impermeáveis, calças compridas, camisa de manga comprida, capa de chuva, luvas de jardinagem e uma mochila pequena. Fornecemos uma lista de embalagem detalhada ao reservar.",
+        "question": "O que devo levar para a caminhada com gorilas?"
+      },
+      "8": {
+        "answer": "A maioria das nacionalidades pode obter um visto na chegada ou e-visa. Portadores de passaportes da União Africana e cidadãos de alguns países entram sem visto. Ajudaremos você a entender seus requisitos específicos.",
+        "question": "Preciso de visto para visitar Ruanda?"
+      }
+    },
+    "overline": "Tem Perguntas?",
+    "title": "Temos Respostas"
+  },
+  "Footer": {
+    "company": "Empresa",
+    "contact": "Contato",
+    "copyright": "© 2025 Vizit Africa. Todos os direitos reservados.",
+    "explore": "Explorar",
+    "links": {
+      "aboutUs": "Sobre Nós",
+      "contactUs": "Contato",
+      "customItineraries": "Itinerários Personalizados",
+      "faq": "Perguntas Frequentes",
+      "gallery": "Galeria",
+      "privacyPolicy": "Política de Privacidade",
+      "termsOfService": "Termos de Serviço",
+      "tripsPackages": "Viagens e Pacotes"
+    },
+    "privacy": "Privacidade",
+    "tagline": "Seu parceiro de viagem confiável em Ruanda. Planejamento profissional para experiências africanas inesquecíveis.",
+    "terms": "Termos"
+  },
+  "Gallery": {
+    "categories": {
+      "adventure": "aventura",
+      "all": "todos",
+      "culture": "cultura",
+      "nature": "natureza",
+      "relax": "relaxar",
+      "urban": "urbano",
+      "wildlife": "vida selvagem"
+    },
+    "description": "Uma seleção curada de momentos capturados através da Terra das Mil Colinas.",
+    "featured": {
+      "description": "Onde a savana encontra o céu. Testemunhe os majestosos Big Five em seu habitat natural.",
+      "overline": "Destaque • Vida Selvagem",
+      "title": "Planícies Douradas de Akagera"
+    },
+    "filterBy": "Filtrar Por",
+    "items": {
+      "1": {
+        "alt": "Arte Imigongo",
+        "caption": "Herança Cultural"
+      },
+      "2": {
+        "alt": "Centro de Convenções de Kigali",
+        "caption": "Kigali Moderna"
+      },
+      "3": {
+        "alt": "Plantação de Chá",
+        "caption": "Chá Nyungwe"
+      },
+      "4": {
+        "alt": "Caminhada com Gorilas",
+        "caption": "Único na Vida"
+      },
+      "5": {
+        "alt": "Pôr do Sol no Safari",
+        "caption": "Planícies Douradas"
+      },
+      "6": {
+        "alt": "Caminhada no Dossel",
+        "caption": "Acima das Árvores"
+      },
+      "7": {
+        "alt": "Lago Kivu",
+        "caption": "Águas Serenas"
+      },
+      "8": {
+        "alt": "Monte Bisoke",
+        "caption": "Vistas Vulcânicas"
+      },
+      "9": {
+        "alt": "Girafas",
+        "caption": "Gigantes de Akagera"
+      },
+      "10": {
+        "alt": "Dança Tradicional",
+        "caption": "Dançarinos Intore"
+      },
+      "11": {
+        "alt": "Chimpanzé",
+        "caption": "Primos Primatas"
+      },
+      "12": {
+        "alt": "Cerejas de Café",
+        "caption": "Ouro de Ruanda"
+      }
+    },
+    "overline": "A Coleção",
+    "quote": {
+      "overline": "Vozes de Ruanda",
+      "text": "No coração da África, cada paisagem conta uma história de resiliência e beleza."
+    },
+    "title": "Histórias Visuais"
+  },
+  "Hero": {
+    "coordinates": "1°28'S, 29°32'E",
+    "location": "P.N. dos Vulcões",
+    "slides": {
+      "1": {
+        "description": "Descubra as histórias não contadas do coração da África. Onde a névoa encontra a montanha e o silêncio fala muito.",
+        "heading1": "Majestoso",
+        "heading2": "Horizonte",
+        "subheading": "Visite Ruanda 2026"
+      },
+      "2": {
+        "description": "Experimente o pulso da selva e a beleza serena de nossas terras altas protegidas.",
+        "heading1": "Coração",
+        "heading2": "Selvagem",
+        "subheading": "Santuário de Vida Selvagem"
+      },
+      "3": {
+        "description": "Encontre gigantes gentis em seu habitat natural. Uma conexão profunda com os tesouros mais raros da natureza.",
+        "heading1": "Vale da",
+        "heading2": "Névoa",
+        "subheading": "Planaltos dos Gorilas"
+      },
+      "4": {
+        "description": "Relaxe nas águas esmeralda do Lago Kivu. Um paraíso para relaxamento, aventura e reflexão.",
+        "heading1": "Costas",
+        "heading2": "Serenas",
+        "subheading": "Lago Kivu"
+      },
+      "5": {
+        "description": "Sinta a energia de Kigali. Uma cidade de inovação, arte e hospitalidade calorosa surgindo das colinas.",
+        "heading1": "Ritmo",
+        "heading2": "Urbano",
+        "subheading": "Cultura Vibrante"
+      }
+    }
+  },
+  "HowItWorks": {
+    "description": "Desde sua primeira consulta até o pouso em Kigali, orquestramos cada detalhe para que você possa se concentrar na aventura.",
+    "overline": "Sua Jornada Começa Aqui",
+    "steps": {
+      "1": {
+        "description": "Conte-nos suas datas de viagem, tamanho do grupo e o que você gostaria de experimentar.",
+        "title": "Compartilhe Seu Plano"
+      },
+      "2": {
+        "description": "Nossa equipe busca disponibilidade atual e preços de parceiros confiáveis.",
+        "title": "Encontramos as Melhores Opções"
+      },
+      "3": {
+        "description": "Selecione opções personalizadas para voos, estadias, transporte e guias.",
+        "title": "Escolha Suas Preferências"
+      },
+      "4": {
+        "description": "Cuidamos de todas as reservas e logística. Você apenas aproveita sua jornada.",
+        "title": "Confirme e Vá"
+      }
+    },
+    "title": "Quatro Passos para o Paraíso"
+  },
+  "LandingExperiences": {
+    "cta": "Explorar",
+    "items": {
+      "1": {
+        "description": "Encontros cara a cara com gigantes gentis.",
+        "location": "Parque Nacional dos Vulcões",
+        "title": "Gorilas da Montanha"
+      },
+      "2": {
+        "description": "Florestas tropicais antigas repletas de primatas.",
+        "location": "Floresta de Nyungwe",
+        "title": "Trekking de Chimpanzés"
+      },
+      "3": {
+        "description": "Leões, rinocerontes e elefantes na savana.",
+        "location": "Parque Nacional Akagera",
+        "title": "Safári"
+      },
+      "4": {
+        "description": "Relaxe nas margens do maior lago de Ruanda.",
+        "location": "Província do Oeste",
+        "title": "Relaxamento no Lago Kivu"
+      },
+      "5": {
+        "description": "Mercados vibrantes, galerias de arte e história.",
+        "location": "Cidade de Kigali",
+        "title": "Tour Cultural em Kigali"
+      }
+    },
+    "overline": "Experiências Curadas",
+    "title": "Jornada Pela\nPaisagem"
+  },
+  "LandingGallery": {
+    "description": "Veja o mundo através dos olhos de nossos viajantes. De estadias luxuosas a aventuras selvagens.",
+    "items": {
+      "1": {
+        "alt": "Arte Imigongo",
+        "caption": "Herança Cultural"
+      },
+      "2": {
+        "alt": "Centro de Convenções de Kigali",
+        "caption": "Kigali Moderna"
+      },
+      "3": {
+        "alt": "Plantação de Chá",
+        "caption": "Chá de Nyungwe"
+      },
+      "4": {
+        "alt": "Trekking de Gorilas",
+        "caption": "Uma Vez na Vida"
+      },
+      "5": {
+        "alt": "Pôr do Sol no Safári",
+        "caption": "Planícies Douradas"
+      },
+      "6": {
+        "alt": "Caminhada no Dossel",
+        "caption": "Acima das Árvores"
+      }
+    },
+    "overline": "Histórias Visuais",
+    "title": "Momentos \nCapturados",
+    "viewAll": "Ver Galeria Completa"
+  },
+  "Meta": {
+    "about": {
+      "description": "Conheça nossa missão de fornecer experiências de viagem autênticas em Ruanda.",
+      "title": "Sobre Nós | Vizit Africa"
+    },
+    "contact": {
+      "description": "Entre em contato com nossos especialistas em viagens para planejar sua aventura em Ruanda.",
+      "title": "Contate-nos | Vizit Africa"
+    },
+    "home": {
+      "description": "Experimente o melhor de Ruanda com pacotes de viagem personalizados. De caminhadas com gorilas a tours pela cidade de Kigali, cuidamos de voos, hotéis e guias.",
+      "title": "Vizit Africa | Experiências de Viagem Curadas em Ruanda"
+    },
+    "services": {
+      "description": "Explore nossos hotéis curados, aluguel de carros e guias locais.",
+      "title": "Nossos Serviços | Vizit Africa"
+    }
+  },
+  "Navigation": {
+    "aboutUs": "Sobre Nós",
+    "contact": "Contato",
+    "experiences": "Experiências",
+    "gallery": "Galeria",
+    "services": "Serviços"
+  },
+  "PlanTrip": {
+    "confirmation": {
+      "dashboardButton": "Ir para o Painel",
+      "homeButton": "Voltar para Início",
+      "referenceNumber": "Número de Referência",
+      "steps": {
+        "1": {
+          "description": "Um de nossos especialistas em viagens revisará seus voos, hotéis e serviços selecionados para garantir disponibilidade e logística.",
+          "title": "Revisão de Especialistas (24hrs)"
+        },
+        "2": {
+          "description": "Você receberá um itinerário detalhado com preços finais e opções de pagamento por email.",
+          "title": "Proposta Personalizada"
+        }
+      },
+      "subtitle": "Recebemos seu plano de viagem e nossa equipe já está revisando.",
+      "title": "Solicitação Recebida!",
+      "whatNext": "O que acontece a seguir?"
+    },
+    "contactInfo": {
+      "continue": "Continuar para Serviços",
+      "email": "Email",
+      "emailPlaceholder": "voce@exemplo.com",
+      "fullName": "Nome Completo",
+      "namePlaceholder": "João Silva",
+      "phone": "Telefone (Opcional)",
+      "phonePlaceholder": "+1 234 567 8900",
+      "subtitle": "Como podemos entrar em contato com você sobre sua reserva?",
+      "title": "Informação de Contato"
+    },
+    "data": {
+      "amenities": {
+        "Bar": "Bar",
+        "Business Center": "Centro de Negócios",
+        "Butler Service": "Serviço de Mordomo",
+        "Garden": "Jardim",
+        "Gym": "Academia",
+        "Parking": "Estacionamento",
+        "Pool": "Piscina",
+        "Restaurant": "Restaurante",
+        "Rooftop Bar": "Bar na Cobertura",
+        "Spa": "Spa",
+        "WiFi": "WiFi"
+      },
+      "carAttributes": {
+        "Automatic": "Automático",
+        "Diesel": "Diesel",
+        "Hybrid": "Híbrido",
+        "Manual": "Manual",
+        "Petrol": "Gasolina"
+      },
+      "carTypes": {
+        "sedan": "Sedan",
+        "suv": "SUV",
+        "van": "Van"
+      },
+      "features": {
+        "4WD": "4x4",
+        "A/C": "Ar Condicionado",
+        "Bluetooth": "Bluetooth",
+        "GPS": "GPS",
+        "Large Storage": "Grande Armazenamento",
+        "Premium Interior": "Interior Premium",
+        "Premium Leather": "Couro Premium",
+        "Premium Sound": "Som Premium",
+        "Safety Pack": "Pacote de Segurança",
+        "USB": "USB",
+        "USB Charging": "Carregamento USB",
+        "WiFi": "WiFi"
+      },
+      "guideTypes": {
+        "f1": "Guia de Dia Inteiro",
+        "h1": "Guia de Meio Dia",
+        "s1": "Especialista em Safari"
+      }
+    },
+    "header": {
+      "description": "Personalize sua aventura africana perfeita. Cuidaremos dos detalhes enquanto você se concentra na jornada.",
+      "title": "Planeje Sua Viagem"
+    },
+    "review": {
+      "alert": "Após enviar, revisaremos sua solicitação e enviaremos um link de pagamento dentro de 24 horas.",
+      "submit": "Enviar Solicitação de Reserva",
+      "subtitle": "Por favor, revise seus detalhes antes de confirmar",
+      "success": "Reserva enviada! Entraremos em contato dentro de 24 horas.",
+      "title": "Revise Sua Viagem"
+    },
+    "services": {
+      "filters": {
+        "all": "Todos",
+        "budget": "Orçamento (<$150)",
+        "category": "Categoria",
+        "luxury": "Luxo (>$200)",
+        "mid": "Médio ($150-$200)",
+        "price": "Preço",
+        "search": "Pesquisar",
+        "stars": "Estrelas",
+        "stars4plus": "4 Estrelas e Mais",
+        "stars5": "5 Estrellas"
+      },
+      "guidesAlert": "Guias são opcionais, mas altamente recomendados para visitantes de primeira viagem!",
+      "noCars": "Nenhum veículo corresponde aos seus filtros",
+      "noHotels": "Nenhum hotel corresponde aos seus filtros",
+      "reviewBooking": "Revisar Reserva",
+      "tabs": {
+        "cars": "Carros",
+        "guides": "Guias",
+        "hotels": "Hotéis"
+      }
+    },
+    "steps": {
+      "contact": "Contato",
+      "review": "Revisar",
+      "services": "Serviços",
+      "tripDetails": "Detalhes da Viagem"
+    },
+    "summary": {
+      "accommodation": "Acomodação",
+      "dates": "Datas",
+      "days": "dias",
+      "guide": "Guia",
+      "nights": "noites",
+      "perDay": "/ dia",
+      "perNight": "/ noite",
+      "serviceFee": "Taxa de Serviço (5%)",
+      "subtotal": "Subtotal",
+      "title": "Sua Viagem",
+      "total": "Total Estimado",
+      "travelers": "Viajantes",
+      "vehicle": "Veículo",
+      "withDriver": "com Motorista"
+    },
+    "tripDetails": {
+      "adults": "Adultos",
+      "arrival": "Chegada em Ruanda",
+      "children": "Crianças (0-12)",
+      "continue": "Continuar para Info de Contato",
+      "departingFrom": "Saindo De",
+      "departingPlaceholder": "ex: Nova York, Londres, Dubai",
+      "departure": "Partida de Ruanda",
+      "pickDate": "Escolha uma data",
+      "purposes": {
+        "adventure": "Aventura",
+        "business": "Negócios",
+        "family": "Família",
+        "honeymoon": "Lua de Mel",
+        "leisure": "Lazer",
+        "other": "Outro"
+      },
+      "requestsPlaceholder": "Quaisquer requisitos dietéticos, necessidades de acessibilidade ou ocasiões especiais...",
+      "specialRequests": "Pedidos Especiais (Opcional)",
+      "subtitle": "Conte-nos de onde você vem e quando",
+      "title": "Detalhes da Viagem",
+      "tripPurpose": "Propósito da Viagem"
+    }
+  },
+  "Profile": {
+    "header": {
+      "signOut": "Sair",
+      "subtitle": "A Jornada de Sarah",
+      "title": "Perfil do Viajante"
+    },
+    "overview": {
+      "nextTrip": {
+        "adults": "Adultos",
+        "confirmed": "Confirmado",
+        "daysLeft": "Dias Restantes",
+        "imageAlt": "Próxima Viagem",
+        "label": "A Seguir",
+        "status": "Status",
+        "travelers": "Viajantes"
+      },
+      "pendingRequests": {
+        "title": "Pedidos Pendentes"
+      },
+      "stats": {
+        "days": "Dias Viajados",
+        "reviews": "Avaliações",
+        "title": "Suas Estatísticas",
+        "trips": "Viagens Realizadas"
+      }
+    },
+    "saved": {
+      "emptyDescription": "Os itens que você salvar aparecerão aqui.",
+      "emptyTitle": "Nenhum Item Salvo"
+    },
+    "settings": {
+      "email": "Endereço de Email",
+      "fullName": "Nome Completo",
+      "save": "Salvar Alterações",
+      "title": "Configurações da Conta"
+    },
+    "tabs": {
+      "overview": "Visão Geral",
+      "saved": "Salvos",
+      "settings": "Configurações",
+      "trips": "Minhas Viagens"
+    },
+    "trips": {
+      "planNew": "Planejar Nova Viagem",
+      "title": "Histórico de Viagens",
+      "upcoming": "Próximas",
+      "viewDetails": "Ver Detalhes"
+    }
+  },
+  "Services": {
+    "description": "Cuidamos de tudo desde o momento em que você sai de sua porta até o seu retorno, mudado para sempre.",
+    "items": {
+      "experiences": {
+        "description": "Caminhadas com gorilas, plantações de chá e muito mais.",
+        "title": "Experiências Exclusivas"
+      },
+      "flights": {
+        "description": "Voos privados e acesso à classe premium.",
+        "title": "Voos de Luxo"
+      },
+      "hotels": {
+        "description": "Desde pousadas boutique até resorts 5 estrelas.",
+        "title": "Hotéis Curados"
+      },
+      "transfers": {
+        "description": "Transporte terrestre sem problemas.",
+        "title": "Traslados VIP"
+      }
+    },
+    "overline": "Nossos Serviços",
+    "title": "Serviços de Classe Mundial"
+  },
+  "ServicesPage": {
+    "bookService": "Reservar Este Serviço",
+    "categories": {
+      "all": "Todos",
+      "bnbs": "BnBs",
+      "carRentals": "Aluguel de Carros",
+      "guides": "Guias",
+      "hotels": "Hotéis"
+    },
+    "description": "Acomodações curadas, transporte confiável e guias especializados. Tudo o que você precisa para a jornada perfeita.",
+    "items": {
+      "guide-alex": {
+        "description": "Especializado na vida aviária de Akagera e Nyungwe.",
+        "details": [
+          "Mais de 10 anos de experiência de campo.",
+          "Luneta de alta qualidade fornecida.",
+          "Assistência de fotografia.",
+          "Fluente em inglês e francês."
+        ],
+        "title": "Alex - Observador de Pássaros Especialista"
+      },
+      "guide-sarah": {
+        "description": "Desvendando a profunda história e futuro de Kigali.",
+        "details": [
+          "Passeios de museu curados.",
+          "Passeio por galerias de arte.",
+          "Foco em história contemporânea.",
+          "Veículo privado incluído."
+        ],
+        "title": "Sarah - Historiadora Cultural"
+      },
+      "kigali-soul": {
+        "description": "Uma estadia vibrante e artística no coração de Nyamirambo.",
+        "details": [
+          "Móveis feitos localmente.",
+          "Terraço na cobertura com vista para a cidade.",
+          "Café da manhã caseiro incluído.",
+          "A uma curta distância de bares de leite."
+        ],
+        "title": "Kigali Soul Guesthouse"
+      },
+      "land-cruiser-v8": {
+        "description": "O veículo de safári definitivo para qualquer terreno.",
+        "details": [
+          "Teto pop-up para visualização de jogos.",
+          "Transmissão Automática.",
+          "Inclui seguro abrangente.",
+          "Motorista disponível mediante solicitação."
+        ],
+        "title": "Toyota Land Cruiser V8"
+      },
+      "lavender-home": {
+        "description": "Aconchegante bed and breakfast familiar perto do centro de convenções.",
+        "details": [
+          "Ambiente de jardim exuberante.",
+          "Internet de fibra de alta velocidade.",
+          "Transporte para o aeroporto disponível.",
+          "Bairro residencial tranquilo."
+        ],
+        "title": "The Lavender Home"
+      },
+      "one-and-only": {
+        "description": "Um assento exclusivo na primeira fila para os gorilas da montanha.",
+        "details": [
+          "Aninhado em floresta de eucaliptos.",
+          "Lodges privados com lareiras.",
+          "Piscina infinita com vista para vulcões.",
+          "Acesso para heliporto."
+        ],
+        "title": "One&Only Gorilla's Nest"
+      },
+      "rav4-hire": {
+        "description": "Perfeito para dirigir na cidade e aventuras leves fora de estrada.",
+        "details": [
+          "Eficiente em combustível.",
+          "Conforto de SUV compacto.",
+          "Sistema de Áudio Bluetooth.",
+          "Quilometragem ilimitada incluída."
+        ],
+        "title": "Toyota RAV4 (Novo Modelo)"
+      },
+      "the-retreat": {
+        "description": "O principal hotel boutique de luxo de Kigali com piscinas aquecidas por energia solar.",
+        "details": [
+          "11 Villas de Luxo com Piscina.",
+          "Restaurante e Bar Fusion.",
+          "Spa de Bem-Estar e Academia.",
+          "Localizado no tranquilo Kiyovu."
+        ],
+        "title": "The Retreat by Heaven"
+      }
+    },
+    "noResults": "Nenhum serviço encontrado correspondente aos seus critérios.",
+    "overline": "O Índice",
+    "searchPlaceholder": "Pesquisar serviços...",
+    "sort": "Ordenar:",
+    "sortOptions": {
+      "az": "A-Z",
+      "priceHighLow": "Preço: Alto a Baixo",
+      "priceLowHigh": "Preço: Baixo a Alto",
+      "recommended": "Recomendado"
+    },
+    "title": "Nossos Serviços"
+  },
+  "SocialProof": {
+    "tagline": "Confiado por viajantes e parceiros globais"
+  },
+  "Testimonials": {
+    "description": "Histórias reais de viagens reais. Veja por que milhares de aventureiros escolhem a Vizit Africa.",
+    "items": {
+      "1": {
+        "content": "A Vizit Africa realizou nosso sonho de caminhar com gorilas. A logística foi impecável e nosso guia Jean-Pierre era incrivelmente experiente. Altamente recomendado!",
+        "country": "Reino Unido",
+        "name": "Sarah Mitchell",
+        "role": "Viajante de Aventura"
+      },
+      "2": {
+        "content": "Precisava de um aluguel de carro rápido e hotel para uma conferência em Kigali. A equipe deles organizou tudo em horas. Profissional, confiável e excelente serviço.",
+        "country": "EUA",
+        "name": "John Davis",
+        "role": "Viajante de Negócios"
+      },
+      "3": {
+        "content": "Viajar com crianças pode ser estressante, mas a Vizit Africa cuidou de tudo. O resort no Lago Kivu que sugeriram foi perfeito para nossa família. Voltaremos!",
+        "country": "Quênia",
+        "name": "Aisha Mohammed",
+        "role": "Férias em Família"
+      },
+      "4": {
+        "content": "Como viajante solo, a segurança era minha prioridade. Seus guias locais me fizeram sentir completamente à vontade enquanto me mostravam joias escondidas que eu nunca encontraria sozinho.",
+        "country": "Cingapura",
+        "name": "Marcus Chen",
+        "role": "Explorador Solo"
+      },
+      "5": {
+        "content": "A hora dourada em Akagera foi mágica. Eles sabiam exatamente onde nos posicionar para as melhores fotos. Meu portfólio nunca esteve melhor!",
+        "country": "França",
+        "name": "Emma Laurent",
+        "role": "Fotógrafa"
+      }
+    },
+    "overline": "O Que Dizem",
+    "title": "Histórias de Viajantes"
+  },
+  "WhyUs": {
+    "benefits": [
+      "Preços em tempo real de parceiros verificados",
+      "Especialistas locais com profundo conhecimento de Ruanda",
+      "Suporte 24/7 durante sua viagem",
+      "Reserva e cancelamento flexíveis",
+      "Custos transparentes sem taxas ocultas"
+    ],
+    "description": "Não apenas reservamos viagens; criamos legados pessoais. Aqui está o que distingue nossas jornadas das demais.",
+    "overline": "Por Que Nos Escolher",
+    "stats": {
+      "countries": {
+        "label": "Países Atendidos",
+        "value": "15+"
+      },
+      "rating": {
+        "label": "Avaliação Média",
+        "value": "4.9"
+      },
+      "travelers": {
+        "label": "Viajantes Felizes",
+        "value": "200+"
+      }
+    },
+    "title": "A Diferença Vizit"
+  }
+}
